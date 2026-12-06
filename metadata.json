@@ -1,0 +1,6 @@
+{
+  "name": "حارس الشبكة | NetGuardian",
+  "description": "منصة محاكاة تفاعلية تعليمية لإدارة وتشخيص أعطال الشبكات والأمن السيبراني بأسلوب مركز عمليات الشبكة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
